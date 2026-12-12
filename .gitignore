@@ -1,0 +1,29 @@
+# Xcode and macOS
+.DS_Store
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.dSYM/
+*.app/
+
+# Device builds, signing material and local settings
+*.ipa
+*.zip
+*.shortcut
+*.p12
+*.p8
+*.key
+*.pem
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.entitlements.local
+.env
+.env.*
+
+# Keep only the 1.4 demo and its selected frames
+/NoelDuo*-preview.mp4
+!/NoelDuo-1.4-preview.mp4
+/*示例.png

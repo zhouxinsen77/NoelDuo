@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDisplayName</key><string>星夜圣诞树</string>
+  <key>CFBundleName</key><string>NoelDuo</string>
+  <key>CFBundleIdentifier</key><string>app.noelparallax.noelduo</string>
+  <key>CFBundleExecutable</key><string>NoelDuo</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.4</string>
+  <key>CFBundleVersion</key><string>6</string>
+  <key>MinimumOSVersion</key><string>27.1</string>
+  <key>CFBundleSupportedPlatforms</key><array><string>iPhoneOS</string></array>
+  <key>UIDeviceFamily</key><array><integer>1</integer></array>
+  <key>LSRequiresIPhoneOS</key><true/>
+  <key>CFBundleIcons</key>
+  <dict><key>CFBundlePrimaryIcon</key><dict>
+    <key>CFBundleIconFiles</key><array><string>AppIcon60x60</string></array>
+  </dict></dict>
+  <key>CFBundleURLTypes</key><array><dict>
+    <key>CFBundleURLName</key><string>app.noelparallax.track</string>
+    <key>CFBundleURLSchemes</key><array><string>noelparallax</string></array>
+  </dict></array>
+  <key>NSCameraUsageDescription</key><string>使用前置摄像头识别五指开合、双手距离和头部位置。画面仅在本机实时处理，不录像或上传。</string>
+  <key>UILaunchScreen</key><dict/>
+  <key>UIUserInterfaceStyle</key><string>Dark</string>
+  <key>UISupportedInterfaceOrientations</key><array>
+    <string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationPortraitUpsideDown</string>
+    <string>UIInterfaceOrientationLandscapeRight</string><string>UIInterfaceOrientationLandscapeLeft</string>
+  </array>
+  <key>UIApplicationSceneManifest</key>
+  <dict>
+    <key>UIApplicationSupportsMultipleScenes</key><false/>
+    <key>UISceneConfigurations</key><dict>
+      <key>UIWindowSceneSessionRoleApplication</key>
+      <array><dict>
+        <key>UISceneConfigurationName</key><string>Noel</string>
+        <key>UISceneDelegateClassName</key><string>NoelSceneDelegate</string>
+      </dict></array>
+    </dict>
+  </dict>
+</dict>
+</plist>
