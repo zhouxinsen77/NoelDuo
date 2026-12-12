@@ -1,0 +1,195 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A7CD2026000000000000044D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000065;};
+        A7CD2026000000000000044E /* HeadCamera.m in Sources */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000066;};
+        A7CD2026000000000000044F /* NoelRenderer.m in Sources */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000067;};
+        A7CD20260000000000000461 /* NoelViewer.m in Sources */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000072;};
+        A7CD20260000000000000460 /* NoelAlbum.m in Sources */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000070;};
+        A7CD20260000000000000515 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD2026000000000000012D;};
+        A7CD20260000000000000516 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD2026000000000000012E;};
+        A7CD20260000000000000517 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD2026000000000000012F;};
+        A7CD20260000000000000518 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000130;};
+        A7CD20260000000000000519 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000131;};
+        A7CD2026000000000000051A /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000132;};
+        A7CD2026000000000000051B /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000133;};
+        A7CD2026000000000000058B /* AVFAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000183;};
+        A7CD2026000000000000058C /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000184;};
+        A7CD2026000000000000051C /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000134;};
+        A7CD2026000000000000051D /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000135;};
+        A7CD2026000000000000051E /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000136;};
+        A7CD2026000000000000051F /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7CD20260000000000000137;};
+        A7CD202600000000000004B1 /* pine.bin in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000C9;};
+        A7CD202600000000000004B2 /* valley.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000CA;};
+        A7CD202600000000000004B3 /* valley-tall.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000CB;};
+        A7CD202600000000000004B4 /* AppIcon60x60.png in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000CC;};
+        A7CD202600000000000004B5 /* AppIcon60x60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000CD;};
+        A7CD202600000000000004B6 /* AppIcon60x60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000CE;};
+        A7CD202600000000000004B7 /* Noel.metal in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000CF;};
+        A7CD202600000000000004B9 /* Locket.metal in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000D1;};
+        A7CD202600000000000004B8 /* Christmas.m4a in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000D0;};
+        A7CD202600000000000004BA /* Cosmos.metal in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000D2;};
+        A7CD202600000000000004BB /* Finery.metal in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000D3;};
+        A7CD202600000000000004BC /* Presents.metal in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000D4;};
+        A7CD202600000000000004BD /* Magic.metal in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000D5;};
+        A7CD202600000000000004BE /* sleigh.rgba in Resources */ = {isa = PBXBuildFile; fileRef = A7CD202600000000000000D6;};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A7CD20260000000000000065 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "main.m"; sourceTree = "<group>";};
+        A7CD20260000000000000066 /* HeadCamera.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "HeadCamera.m"; sourceTree = "<group>";};
+        A7CD20260000000000000067 /* NoelRenderer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NoelRenderer.m"; sourceTree = "<group>";};
+        A7CD20260000000000000072 /* NoelViewer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NoelViewer.m"; sourceTree = "<group>";};
+        A7CD20260000000000000070 /* NoelAlbum.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "NoelAlbum.m"; sourceTree = "<group>";};
+        A7CD20260000000000000068 /* NoelRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NoelRenderer.h"; sourceTree = "<group>";};
+        A7CD20260000000000000073 /* NoelViewer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NoelViewer.h"; sourceTree = "<group>";};
+        A7CD20260000000000000071 /* NoelAlbum.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NoelAlbum.h"; sourceTree = "<group>";};
+        A7CD20260000000000000069 /* HeadCamera.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "HeadCamera.h"; sourceTree = "<group>";};
+        A7CD202600000000000000C9 /* pine.bin */ = {isa = PBXFileReference; lastKnownFileType = file; path = "pine.bin"; sourceTree = "<group>";};
+        A7CD202600000000000000CA /* valley.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "valley.jpg"; sourceTree = "<group>";};
+        A7CD202600000000000000CB /* valley-tall.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "valley-tall.jpg"; sourceTree = "<group>";};
+        A7CD202600000000000000CC /* AppIcon60x60.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon60x60.png"; sourceTree = "<group>";};
+        A7CD202600000000000000CD /* AppIcon60x60@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon60x60@2x.png"; sourceTree = "<group>";};
+        A7CD202600000000000000CE /* AppIcon60x60@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon60x60@3x.png"; sourceTree = "<group>";};
+        A7CD202600000000000000CF /* Noel.metal */ = {isa = PBXFileReference; explicitFileType = text; path = "Noel.metal"; sourceTree = "<group>";};
+        A7CD202600000000000000D1 /* Locket.metal */ = {isa = PBXFileReference; explicitFileType = text; path = "Locket.metal"; sourceTree = "<group>";};
+        A7CD202600000000000000D0 /* Christmas.m4a */ = {isa = PBXFileReference; lastKnownFileType = audio.m4a; path = "Christmas.m4a"; sourceTree = "<group>";};
+        A7CD2026000000000000012D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/Foundation.framework"; sourceTree = SDKROOT;};
+        A7CD2026000000000000012E /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/UIKit.framework"; sourceTree = SDKROOT;};
+        A7CD2026000000000000012F /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/CoreGraphics.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000130 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/QuartzCore.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000131 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/Metal.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000132 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/MetalKit.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000133 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/AVFoundation.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000183 /* AVFAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/AVFAudio.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000184 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/PhotosUI.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000134 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/CoreMedia.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000135 /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/CoreVideo.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000136 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/Vision.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000137 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = "System/Library/Frameworks/ImageIO.framework"; sourceTree = SDKROOT;};
+        A7CD20260000000000000033 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>";};
+        A7CD20260000000000000034 /* NoelDuo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "NoelDuo.app"; sourceTree = BUILT_PRODUCTS_DIR;};
+        A7CD202600000000000000D2 /* Cosmos.metal */ = {isa = PBXFileReference; explicitFileType = text; path = "Cosmos.metal"; sourceTree = "<group>";};
+        A7CD202600000000000000D3 /* Finery.metal */ = {isa = PBXFileReference; explicitFileType = text; path = "Finery.metal"; sourceTree = "<group>";};
+        A7CD202600000000000000D4 /* Presents.metal */ = {isa = PBXFileReference; explicitFileType = text; path = "Presents.metal"; sourceTree = "<group>";};
+        A7CD202600000000000000D5 /* Magic.metal */ = {isa = PBXFileReference; explicitFileType = text; path = "Magic.metal"; sourceTree = "<group>";};
+        A7CD202600000000000000D6 /* sleigh.rgba */ = {isa = PBXFileReference; lastKnownFileType = file; path = "sleigh.rgba"; sourceTree = "<group>";};
+        A7CD202600000000000000D7 /* Chime.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Chime.h"; sourceTree = "<group>";};
+        A7CD202600000000000000D8 /* HandPose.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "HandPose.h"; sourceTree = "<group>";};
+        A7CD202600000000000000D9 /* TouchShape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "TouchShape.h"; sourceTree = "<group>";};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        A7CD20260000000000000015 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A7CD20260000000000000515, A7CD20260000000000000516, A7CD20260000000000000517, A7CD20260000000000000518, A7CD20260000000000000519, A7CD2026000000000000051A, A7CD2026000000000000051B, A7CD2026000000000000058B, A7CD2026000000000000058C, A7CD2026000000000000051C, A7CD2026000000000000051D, A7CD2026000000000000051E, A7CD2026000000000000051F, ); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        A7CD2026000000000000000A /* Main */ = {isa = PBXGroup; children = (A7CD2026000000000000000B, A7CD2026000000000000000C, A7CD20260000000000000033, A7CD2026000000000000000D, A7CD2026000000000000000E, ); sourceTree = "<group>";};
+        A7CD2026000000000000000B /* Sources */ = {isa = PBXGroup; path = Sources; children = (A7CD20260000000000000065, A7CD20260000000000000066, A7CD20260000000000000067, A7CD20260000000000000072, A7CD20260000000000000070, A7CD20260000000000000068, A7CD20260000000000000073, A7CD20260000000000000071, A7CD20260000000000000069, A7CD202600000000000000D7, A7CD202600000000000000D8, A7CD202600000000000000D9, ); sourceTree = "<group>";};
+        A7CD2026000000000000000C /* Resources */ = {isa = PBXGroup; path = Resources; children = (A7CD202600000000000000C9, A7CD202600000000000000CA, A7CD202600000000000000CB, A7CD202600000000000000CC, A7CD202600000000000000CD, A7CD202600000000000000CE, A7CD202600000000000000CF, A7CD202600000000000000D1, A7CD202600000000000000D2, A7CD202600000000000000D3, A7CD202600000000000000D4, A7CD202600000000000000D5, A7CD202600000000000000D6, A7CD202600000000000000D0, ); sourceTree = "<group>";};
+        A7CD2026000000000000000D /* Frameworks */ = {isa = PBXGroup; name = Frameworks; children = (A7CD2026000000000000012D, A7CD2026000000000000012E, A7CD2026000000000000012F, A7CD20260000000000000130, A7CD20260000000000000131, A7CD20260000000000000132, A7CD20260000000000000133, A7CD20260000000000000183, A7CD20260000000000000184, A7CD20260000000000000134, A7CD20260000000000000135, A7CD20260000000000000136, A7CD20260000000000000137, ); sourceTree = "<group>";};
+        A7CD2026000000000000000E /* Products */ = {isa = PBXGroup; name = Products; children = (A7CD20260000000000000034, ); sourceTree = "<group>";};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A7CD20260000000000000002 /* NoelDuo */ = {isa = PBXNativeTarget; 
+            buildConfigurationList = A7CD2026000000000000001F;
+            buildPhases = (A7CD20260000000000000014, A7CD20260000000000000015, A7CD20260000000000000016, );
+            buildRules = ();
+            dependencies = ();
+            name = NoelDuo;
+            productName = NoelDuo;
+            productReference = A7CD20260000000000000034;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        A7CD20260000000000000001 /* Project object */ = {isa = PBXProject; 
+            attributes = { TargetAttributes = { A7CD20260000000000000002 = { ProvisioningStyle = Automatic; }; }; };
+            buildConfigurationList = A7CD2026000000000000001E;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = zh_CN;
+            hasScannedForEncodings = 0;
+            knownRegions = (zh_CN, Base, );
+            mainGroup = A7CD2026000000000000000A;
+            productRefGroup = A7CD2026000000000000000E;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A7CD20260000000000000002, );
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        A7CD20260000000000000016 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A7CD202600000000000004B1, A7CD202600000000000004B2, A7CD202600000000000004B3, A7CD202600000000000004B4, A7CD202600000000000004B5, A7CD202600000000000004B6, A7CD202600000000000004B7, A7CD202600000000000004B9, A7CD202600000000000004BA, A7CD202600000000000004BB, A7CD202600000000000004BC, A7CD202600000000000004BD, A7CD202600000000000004BE, A7CD202600000000000004B8, ); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        A7CD20260000000000000014 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A7CD2026000000000000044D, A7CD2026000000000000044E, A7CD2026000000000000044F, A7CD20260000000000000461, A7CD20260000000000000460, ); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        A7CD2026000000000000003C /* Debug */ = {isa = XCBuildConfiguration; 
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                IPHONEOS_DEPLOYMENT_TARGET = 27.1;
+                SDKROOT = iphoneos;
+                GCC_OPTIMIZATION_LEVEL = 0;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+            };
+            name = Debug;
+        };
+        A7CD2026000000000000003D /* Release */ = {isa = XCBuildConfiguration; 
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                IPHONEOS_DEPLOYMENT_TARGET = 27.1;
+                SDKROOT = iphoneos;
+                GCC_OPTIMIZATION_LEVEL = s;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+            };
+            name = Release;
+        };
+        A7CD2026000000000000003E /* Debug */ = {isa = XCBuildConfiguration; 
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = app.noelparallax.noelduo;
+                PRODUCT_NAME = NoelDuo;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        A7CD2026000000000000003F /* Release */ = {isa = XCBuildConfiguration; 
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = app.noelparallax.noelduo;
+                PRODUCT_NAME = NoelDuo;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A7CD2026000000000000001E /* Project */ = {isa = XCConfigurationList; buildConfigurations = (A7CD2026000000000000003C, A7CD2026000000000000003D, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+        A7CD2026000000000000001F /* NoelDuo */ = {isa = XCConfigurationList; buildConfigurations = (A7CD2026000000000000003E, A7CD2026000000000000003F, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+/* End XCConfigurationList section */
+    };
+    rootObject = A7CD20260000000000000001 /* Project object */;
+}
